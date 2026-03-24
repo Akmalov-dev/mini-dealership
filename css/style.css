@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f0f0f,#1f1f1f);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Porsche rasm */
+.porsche-img{
+    width: 550px;
+    transition: 0.4s;
+}
+
+.porsche-img:hover{
+    transform: scale(1.05);
+}
+
+/* title */
+.font-turbos{
+    font-size: 40px;
+    margin-top: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* counter box */
+.counter{
+    margin-top: 40px;
+    background: #181818;
+    padding: 30px 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* count number */
+.count{
+    font-size: 45px;
+    width: 60px;
+    text-align: center;
+}
+
+/* plus minus buttons */
+.inc,
+.dec{
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* plus */
+.inc{
+    background: #00c853;
+    color: white;
+}
+
+.inc:hover{
+    background: #00e676;
+}
+
+/* minus */
+.dec{
+    background: #d50000;
+    color: white;
+}
+
+.dec:hover{
+    background: #ff1744;
+}
+
+/* buy cancel area */
+.buy-res{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* buy button */
+.btn-buy{
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-buy:hover{
+    background: orange;
+}
+
+/* cancel button */
+.res{
+    padding: 10px 20px;
+    background: #444;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.res:hover{
+    background: #666;
+}
